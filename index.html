@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha Técnica PP7 · Vigilancia Privada Ilegal · GESEG · Rebolo 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400;1,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+:root{
+  --bg:#F4F4F4;--surface:#FFFFFF;--card:#FFFFFF;--card2:#F7F8FA;
+  --navy:#002855;--cobalt:#0057A8;--cobalt2:#00468A;
+  --gold:#C8A84B;--gold2:#9C7A2E;
+  --gold-bg:rgba(200,168,75,.13);--gold-brd:rgba(200,168,75,.38);
+  --stl-bg:rgba(0,87,168,.07);--stl-brd:rgba(0,87,168,.22);
+  --teal:#0E9F6E;--teal-bg:rgba(14,159,110,.09);--teal-brd:rgba(14,159,110,.25);
+  --orange:#E07A28;--orange-d:#B85C00;
+  --orange-bg:rgba(224,122,40,.09);--orange-brd:rgba(224,122,40,.30);
+  --accent:#D6534A;--acc2:#C0392B;
+  --acc-bg:rgba(214,83,74,.08);--acc-brd:rgba(214,83,74,.28);
+  --border:rgba(0,40,85,.11);--brd2:rgba(0,40,85,.06);
+  --ink:#1C2B3A;--ink2:#3D5568;--ink3:#5A6878;
+  --r:10px;--r2:16px;--r3:24px;
+  --sh:0 4px 24px rgba(0,40,85,.07);
+  --sh2:0 2px 12px rgba(0,40,85,.05);
+  --font-d:'Fraunces',Georgia,serif;
+  --font-b:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);min-height:100vh;font-size:15px;line-height:1.7;}
+
+/* ── STRIPE ── */
+.stripe{height:3px;background:linear-gradient(90deg,var(--cobalt),var(--gold),var(--teal),var(--accent),var(--cobalt));background-size:400% 100%;animation:sA 6s linear infinite;}
+@keyframes sA{0%{background-position:0%}100%{background-position:400%}}
+
+/* ── TOPBAR ── */
+.topbar{background:rgba(255,255,255,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);padding:11px 36px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;position:sticky;top:3px;z-index:100;}
+.tb-brand{display:flex;align-items:center;gap:12px;}
+.tb-name{font-family:var(--font-d);font-size:.88em;font-weight:600;color:var(--ink);line-height:1.2;}
+.tb-name span{display:block;font-family:var(--font-b);font-weight:400;font-size:.80em;color:var(--ink3);}
+.tb-pills{display:flex;gap:7px;flex-wrap:wrap;}
+.pill{padding:4px 12px;border-radius:20px;font-size:.67em;font-weight:700;letter-spacing:.04em;border:1px solid;white-space:nowrap;}
+.pill-gold{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.pill-stl{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.pill-red{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.pill-teal{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(150deg,#002855 0%,#0057A8 100%);padding:52px 36px 72px;position:relative;overflow:hidden;}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:28px;background:var(--bg);border-radius:28px 28px 0 0;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:52px 52px;}
+.hero-glow{position:absolute;top:-80px;right:-60px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(200,168,75,.20) 0%,transparent 65%);pointer-events:none;}
+.hero-inner{max-width:920px;margin:0 auto;position:relative;z-index:1;}
+.doc-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,168,75,.16);border:1px solid rgba(200,168,75,.38);padding:5px 15px;border-radius:40px;margin-bottom:18px;font-size:.68em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#FFE9B0;}
+.doc-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 1.6s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.hero h1{font-family:var(--font-d);font-size:clamp(1.7em,3.5vw,2.8em);font-weight:800;color:#fff;line-height:1.1;margin-bottom:14px;font-style:italic;max-width:780px;}
+.hero h1 em{font-style:normal;color:#FFE9B0;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:20px;margin-top:28px;}
+.hm-item{display:flex;flex-direction:column;gap:2px;}
+.hm-val{font-family:var(--font-d);font-size:1.7rem;font-weight:800;color:#fff;line-height:1;}
+.hm-val em{font-style:normal;color:#FFE9B0;font-size:.75em;}
+.hm-lbl{font-size:.67em;color:rgba(255,255,255,.58);text-transform:uppercase;letter-spacing:.08em;}
+.hm-sep{width:1px;background:rgba(255,255,255,.18);align-self:stretch;}
+
+/* ── WRAP ── */
+.wrap{max-width:920px;margin:0 auto;padding:40px 36px 80px;}
+@media(max-width:640px){.wrap{padding:24px 16px 60px;}}
+
+/* ── SECTION TITLE ── */
+.sec-title{font-family:var(--font-d);font-size:1.35em;font-weight:800;color:var(--navy);margin-bottom:6px;font-style:italic;}
+.sec-title em{font-style:normal;color:var(--cobalt);}
+.sec-sub{font-size:.84em;color:var(--ink3);margin-bottom:24px;line-height:1.6;}
+.sec-divider{display:flex;align-items:center;gap:14px;margin-bottom:28px;}
+.sd-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+.sd-line{flex:1;height:1px;background:linear-gradient(90deg,var(--gold-brd),transparent);}
+
+/* ── CARDS ── */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh);margin-bottom:20px;}
+.card-hdr{padding:18px 26px;border-bottom:1px solid var(--brd2);display:flex;align-items:center;gap:14px;background:var(--card);}
+.c-ico{width:42px;height:42px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.25em;}
+.ci-gold{background:var(--gold-bg);border:1px solid var(--gold-brd);}
+.ci-stl{background:var(--stl-bg);border:1px solid var(--stl-brd);}
+.ci-teal{background:var(--teal-bg);border:1px solid var(--teal-brd);}
+.ci-red{background:var(--acc-bg);border:1px solid var(--acc-brd);}
+.ci-org{background:var(--orange-bg);border:1px solid var(--orange-brd);}
+.c-eyebrow{font-size:.66em;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--ink3);margin-bottom:2px;}
+.c-ttl{font-family:var(--font-d);font-size:1em;font-weight:700;color:var(--ink);}
+.card-body{padding:24px 26px;}
+
+/* ── MANIF CARD (para ficha técnica) ── */
+.mc{border-radius:var(--r2);border:1px solid var(--border);margin-bottom:16px;background:var(--card);overflow:hidden;box-shadow:var(--sh2);}
+.mc-head{display:flex;align-items:flex-start;gap:14px;padding:18px 22px;background:var(--card2);border-bottom:1px solid var(--brd2);}
+.mc-num{width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:.95em;font-weight:800;color:var(--gold2);background:var(--gold-bg);border:1.5px solid var(--gold-brd);margin-top:1px;}
+.mc-label{font-size:.66em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--cobalt);margin-bottom:4px;}
+.mc-title{font-family:var(--font-d);font-size:.97em;font-weight:700;color:var(--ink);line-height:1.45;}
+.mc-body{padding:18px 22px;}
+.mc-desc{font-size:.88em;color:var(--ink2);line-height:1.75;margin-bottom:14px;border-left:3px solid var(--gold-brd);padding-left:14px;}
+.mc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:20px;font-size:.72em;font-weight:600;border:1px solid;}
+.tag-red{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.tag-gold{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.tag-stl{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.tag-teal{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+.tag-org{background:var(--orange-bg);border-color:var(--orange-brd);color:var(--orange-d);}
+.mc-ind{background:var(--stl-bg);border:1px solid var(--stl-brd);border-radius:var(--r);padding:11px 14px;}
+.mc-ind-lbl{font-size:.67em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--cobalt);margin-bottom:6px;}
+.mc-ind ul{padding-left:16px;font-size:.84em;color:var(--ink2);line-height:1.8;}
+
+/* ── INFO BOXES ── */
+.ib{border-radius:var(--r);padding:13px 17px;display:flex;gap:11px;align-items:flex-start;margin-bottom:16px;font-size:.87em;line-height:1.68;}
+.ib.red{background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--acc2);}
+.ib.gold{background:var(--gold-bg);border:1px solid var(--gold-brd);color:var(--gold2);}
+.ib.steel{background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--cobalt);}
+.ib.teal{background:var(--teal-bg);border:1px solid var(--teal-brd);color:var(--teal);}
+.ib.orange{background:var(--orange-bg);border:1px solid var(--orange-brd);color:var(--orange-d);}
+.ib .ii{font-size:1.2em;flex-shrink:0;margin-top:1px;}
+.ib p strong{color:inherit;}
+.ib p{margin:0;}
+
+/* ── GRID 2 COL ── */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px;}
+@media(max-width:620px){.grid2{grid-template-columns:1fr;}}
+
+/* ── STAT CARDS ── */
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r2);padding:18px 20px;box-shadow:var(--sh2);display:flex;align-items:flex-start;gap:14px;}
+.sc-ico{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2em;flex-shrink:0;}
+.sc-num{font-family:var(--font-d);font-size:1.8em;font-weight:800;color:var(--navy);line-height:1;}
+.sc-num em{font-style:normal;color:var(--cobalt);font-size:.65em;}
+.sc-lbl{font-size:.75em;color:var(--ink3);margin-top:2px;line-height:1.4;}
+
+/* ── NORMA TABLE ── */
+.norma-table{width:100%;border-collapse:collapse;font-size:.85em;}
+.norma-table th{background:linear-gradient(90deg,var(--navy),var(--cobalt));color:#fff;padding:10px 14px;text-align:left;font-weight:600;letter-spacing:.04em;}
+.norma-table th:first-child{border-radius:var(--r) 0 0 0;}
+.norma-table th:last-child{border-radius:0 var(--r) 0 0;}
+.norma-table td{padding:10px 14px;border-bottom:1px solid var(--brd2);color:var(--ink2);vertical-align:top;line-height:1.55;}
+.norma-table tr:last-child td{border-bottom:none;}
+.norma-table tr:nth-child(even) td{background:var(--card2);}
+.norma-table .nt-lbl{font-weight:700;color:var(--navy);font-size:.82em;}
+
+/* ── STEP CARD (para guía) ── */
+.step-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh);margin-bottom:24px;}
+.step-head{display:flex;align-items:center;gap:0;background:linear-gradient(90deg,var(--navy),var(--cobalt));padding:16px 26px;}
+.step-num{font-family:var(--font-d);font-size:2rem;font-weight:800;color:rgba(255,255,255,.25);line-height:1;margin-right:16px;flex-shrink:0;}
+.step-info{flex:1;}
+.step-tag{font-size:.63em;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.6);margin-bottom:3px;}
+.step-title{font-family:var(--font-d);font-size:1.05em;font-weight:700;color:#fff;line-height:1.2;}
+.step-icon{font-size:1.6em;flex-shrink:0;}
+.step-body{padding:24px 26px;}
+.step-intro{font-size:.9em;color:var(--ink2);line-height:1.7;margin-bottom:18px;padding:14px 18px;background:var(--card2);border-radius:var(--r);border-left:3px solid var(--cobalt);}
+
+/* ── CAMPO ITEM (campos del formulario) ── */
+.campo-item{border-radius:var(--r2);border:1px solid var(--border);margin-bottom:12px;overflow:hidden;background:var(--card);}
+.campo-head{display:flex;align-items:center;gap:10px;padding:13px 18px;background:var(--card2);border-bottom:1px solid var(--brd2);}
+.campo-ico{width:28px;height:28px;border-radius:8px;background:var(--stl-bg);border:1px solid var(--stl-brd);display:flex;align-items:center;justify-content:center;font-size:.85em;flex-shrink:0;}
+.campo-lbl{font-size:.8em;font-weight:700;color:var(--cobalt);flex:1;}
+.campo-req{font-size:.67em;font-weight:700;color:var(--acc2);background:var(--acc-bg);border:1px solid var(--acc-brd);padding:2px 8px;border-radius:20px;}
+.campo-opt{font-size:.67em;font-weight:600;color:var(--ink3);background:var(--card2);border:1px solid var(--border);padding:2px 8px;border-radius:20px;}
+.campo-body{padding:13px 18px;font-size:.84em;color:var(--ink2);line-height:1.7;}
+.campo-tip{display:flex;gap:8px;align-items:flex-start;margin-top:10px;background:var(--gold-bg);border:1px solid var(--gold-brd);border-radius:var(--r);padding:10px 14px;font-size:.82em;color:var(--gold2);}
+
+/* ── NIVEL DEMO ── */
+.nivel-demo{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+.nd-btn{flex:1;min-width:80px;padding:9px 8px;border-radius:var(--r);border:2px solid;text-align:center;font-size:.75em;font-weight:700;}
+.nd-no{border-color:var(--teal-brd);color:var(--teal);background:var(--teal-bg);}
+.nd-leve{border-color:var(--gold-brd);color:var(--gold2);background:var(--gold-bg);}
+.nd-mod{border-color:var(--orange-brd);color:var(--orange-d);background:var(--orange-bg);}
+.nd-alto{border-color:var(--acc-brd);color:var(--acc2);background:var(--acc-bg);}
+
+/* ── ALERTA RESERVA ── */
+.alerta-reserva{background:rgba(192,57,43,.05);border:1.5px solid rgba(192,57,43,.28);border-left:4px solid var(--acc2);border-radius:var(--r2);padding:16px 20px;margin-bottom:20px;}
+.alerta-reserva h3{font-family:var(--font-d);font-size:.95em;font-weight:800;color:var(--acc2);margin-bottom:6px;}
+.alerta-reserva p{font-size:.84em;color:var(--ink2);line-height:1.65;}
+
+/* ── CHIPS DISPLAY (solo decorativos) ── */
+.chip-d{display:inline-flex;align-items:center;gap:4px;padding:4px 11px;border-radius:20px;font-size:.74em;font-weight:600;border:1px solid;margin:3px;}
+.cd-r{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.cd-g{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.cd-s{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.cd-t{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+
+/* ── FOOTER ── */
+.footer{border-top:1px solid var(--border);padding:13px 36px;display:flex;justify-content:space-between;align-items:center;font-size:.72em;color:var(--ink3);flex-wrap:wrap;gap:8px;background:var(--surface);}
+.footer b{color:var(--ink);}
+
+/* ── PRINT ── */
+@media print{
+  .stripe,.topbar{position:static!important;}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .card,.mc,.step-card{break-inside:avoid;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-brand">
+    <div style="background:#fff;border-radius:7px;padding:6px 14px;display:flex;align-items:center;box-shadow:0 1px 6px rgba(0,0,0,.12);">
+      <div style="display:flex;flex-direction:column;align-items:center;line-height:1.2;">
+        <span style="font-weight:800;font-size:1.2em;color:#002855;letter-spacing:.05em;">GESEG</span>
+        <span style="font-size:.55em;font-weight:600;color:#0057A8;letter-spacing:.03em;">Gestión de la Seguridad S.A.S.</span>
+      </div>
+    </div>
+    <div style="width:1px;height:28px;background:rgba(0,40,85,.14);flex-shrink:0;"></div>
+    <div class="tb-name">OSCC — Barranquilla 2026
+      <span>Ficha Técnica · Problema Público N° 7</span>
+    </div>
+  </div>
+  <div class="tb-pills">
+    <span class="pill pill-red">PP7 · Reservado</span>
+    <span class="pill pill-gold">Ficha Técnica Conceptual</span>
+    <span class="pill pill-stl">Consultoría Fase 2 · 2026</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="doc-badge">Ficha Técnica Conceptual · Documento de Referencia Institucional</div>
+    <h1>Vigilancia Privada Ilegal:<br><em>Caracterización del Problema</em><br>y sus Manifestaciones</h1>
+    <div class="hero-meta">
+      <div class="hm-item"><div class="hm-val">7</div><div class="hm-lbl">Problema Público</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">9<em> m.</em></div><div class="hm-lbl">Manifestaciones</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">Rebolo</div><div class="hm-lbl">Barrio focalizado</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">2026</div><div class="hm-lbl">Vigencia</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">🔒</div><div class="hm-lbl">Uso reservado</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENIDO -->
+<div class="wrap">
+
+  <!-- ── DEFINICIÓN ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Definición del <em>Problema Público</em></div>
+  <div class="sec-sub">Marco conceptual y descripción del fenómeno según el diagnóstico del proyecto Consultoría Fase 2 · OSCC Barranquilla.</div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <div class="card-hdr">
+      <div class="c-ico ci-stl">📋</div>
+      <div><div class="c-eyebrow">Problema Público N° 7</div><div class="c-ttl">Vigilancia Privada Ilegal y Control Territorial por Economía Criminal</div></div>
+    </div>
+    <div class="card-body">
+      <p style="font-size:.95em;line-height:1.8;color:var(--ink2);margin-bottom:18px;">
+        <strong style="color:var(--navy);">Definición:</strong> Existencia de múltiples operadores encargados de prestar <strong>servicios de vigilancia pública ilegal de carácter privado</strong> en ciertas zonas de Barranquilla. Estos operadores imponen un orden económico paralelo basado en cobros coercitivos, porte de armas, control de la circulación de personas y bienes, y sustitución funcional de la presencia institucional del Estado.
+      </p>
+      <div class="grid2">
+        <div class="ib gold" style="margin:0"><span class="ii">⚖️</span><p><strong>Naturaleza jurídica:</strong> Constituye extorsión, porte ilegal de armas, usurpación de funciones públicas y concierto para delinquir, según el Código Penal colombiano (artículos 340, 365, 416, 244).</p></div>
+        <div class="ib red" style="margin:0"><span class="ii">🎯</span><p><strong>Impacto en el territorio:</strong> Genera una economía criminal de control territorial que desplaza a las instituciones legítimas del Estado, normaliza la extorsión y limita los derechos de los ciudadanos.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CONTEXTO REBOLO ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Contexto en el <em>Barrio Rebolo</em></div>
+  <div class="sec-sub">Articulación del problema público con las dinámicas específicas del territorio priorizado — Barrio Rebolo, Localidad Suroriente, Barranquilla.</div>
+
+  <div class="grid2">
+    <div class="stat-card">
+      <div class="sc-ico ci-red" style="background:var(--acc-bg);border:1px solid var(--acc-brd);">🏘️</div>
+      <div><div class="sc-num">Suroriente</div><div class="sc-lbl">Localidad focalizada por el proyecto OSCC 2026</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="sc-ico ci-gold">⚠️</div>
+      <div><div class="sc-num">Alta</div><div class="sc-lbl">Vulnerabilidad territorial frente al control ilegal</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="sc-ico ci-stl">🔒</div>
+      <div><div class="sc-num">9</div><div class="sc-lbl">Manifestaciones activas a verificar en campo</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="sc-ico ci-teal">🏛️</div>
+      <div><div class="sc-num">Convive 360</div><div class="sc-lbl">Eje estratégico de intervención — Eje 1 Seguridad</div></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:28px;">
+    <div class="card-hdr"><div class="c-ico ci-gold">📍</div><div><div class="c-eyebrow">Análisis territorial</div><div class="c-ttl">Rebolo como zona de presencia de vigilancia privada ilegal</div></div></div>
+    <div class="card-body">
+      <p style="font-size:.88em;line-height:1.8;color:var(--ink2);margin-bottom:16px;">
+        El Barrio Rebolo, ubicado en la Localidad Suroriente de Barranquilla, presenta características que favorecen el arraigo de operadores de vigilancia ilegal: <strong>alta densidad poblacional en zonas residenciales populares</strong>, presencia de economías informales y comercio de pequeña escala, historial de control territorial por grupos armados ilegales, y limitada respuesta institucional permanente. En este contexto, los operadores de vigilancia ilegal se posicionan como proveedores de un "servicio de seguridad" que los residentes y comerciantes perciben como necesario ante la ausencia del Estado.
+      </p>
+      <div class="ib orange"><span class="ii">🔗</span><p><strong>Articulación con PP8 (Control Territorial):</strong> La vigilancia privada ilegal es frecuentemente el brazo visible y económico de los grupos ilegales que ejercen control territorial (PP8). Ambos fenómenos deben leerse de manera integrada en el diagnóstico de Rebolo: el PP7 es la expresión económica del PP8.</p></div>
+    </div>
+  </div>
+
+  <!-- ── MANIFESTACIONES ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Las 9 <em>Manifestaciones</em> del Problema</div>
+  <div class="sec-sub">Descripción técnica de cada manifestación, sus indicadores de observación en campo y su caracterización de riesgo. Cada manifestación es una señal observable que permite verificar la presencia y el nivel del problema en el territorio.</div>
+
+  <div class="alerta-reserva">
+    <h3>⚠️ Manejo de información — Uso reservado OSCC / VIRTUS GLOBAL</h3>
+    <p>La información relacionada con este problema público es de carácter <strong>reservado</strong>. Los datos sobre actores, alias, zonas de control o cobros específicos deben ser manejados exclusivamente por el equipo técnico autorizado de la OSCC y VIRTUS GLOBAL, en coordinación con las autoridades de seguridad competentes (SIJIN, Fiscalía, GAULA). No debe ser compartida públicamente ni con actores no autorizados.</p>
+  </div>
+
+  
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">1</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 1 de 9</div>
+              <div class="mc-title">Distintivos e identificación del operador</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Algunos de los que ejercen el servicio de vigilancia tienen <strong>distintivos visibles</strong> — busos, pitos, motos con marcas propias — que les permiten ser identificados por la comunidad como integrantes del dispositivo ilegal.</p>
+            <div class="mc-tags"><span class="tag tag-org">Observación directa</span><span class="tag tag-org">Alta visibilidad pública</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Verificar si hay uniformes o elementos identificativos</li><li>Registrar tipo y color de distintivos observados</li><li>Documentar tipo de movilización (moto, a pie, vehículo)</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">2</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 2 de 9</div>
+              <div class="mc-title">Cobro por protección — vacuna</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Se exige un <strong>cobro sistemático por 'protección'</strong> a los habitantes de la zona y, especialmente, a quienes ejercen actividades comerciales. Este cobro forzado — conocido como 'vacuna' — es percibido como inevitable por la mayoría de los afectados.</p>
+            <div class="mc-tags"><span class="tag tag-red">Extorsión territorial</span><span class="tag tag-red">Alta gravedad penal</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Consultar a comerciantes sobre cobros periódicos</li><li>Identificar montos y periodicidad del cobro</li><li>Registrar si hay represalias a quienes no pagan</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">3</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 3 de 9</div>
+              <div class="mc-title">Escoltas a proveedores y entrantes al barrio</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Se ofrecen y visualizan <strong>servicios de escoltas a proveedores</strong> de bienes que ingresan al barrio o sector. El acompañamiento se cobra como un servicio, generando una economía extorsiva que controla la circulación económica.</p>
+            <div class="mc-tags"><span class="tag tag-red">Control de flujos económicos</span><span class="tag tag-red">Extorsión encubierta</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Consultar a transportistas y proveedores</li><li>Identificar el costo del servicio de escolta</li><li>Verificar si es obligatorio o voluntario</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">4</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 4 de 9</div>
+              <div class="mc-title">Marcación de propiedad privada</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Procesos de <strong>marcación visible en la propiedad privada</strong> — casas, locales, parqueaderos — que indican que el inmueble o negocio paga y usa el servicio de seguridad privada ilegal. Funciona como señal territorial de protección.</p>
+            <div class="mc-tags"><span class="tag tag-gold">Evidencia física documentable</span><span class="tag tag-gold">Marca de legitimación social</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Buscar stickers, grafitis o sellos en puertas y fachadas</li><li>Fotografiar las marcas sin identificar personas</li><li>Consultar a vecinos sobre el significado de las marcas</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">5</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 5 de 9</div>
+              <div class="mc-title">Porte permanente de armas</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Los vigilantes ilegales <strong>portan armas de fuego visibles de manera permanente</strong> como mecanismo de intimidación y demostración de control territorial. El porte abierto es una señal deliberada de poder.</p>
+            <div class="mc-tags"><span class="tag tag-red">Intimidación armada</span><span class="tag tag-red">Delito flagrante</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Registrar si se observan armas visibles</li><li>Identificar tipo de armas (cortas, largas)</li><li>Documentar horarios de mayor visibilidad</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">6</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 6 de 9</div>
+              <div class="mc-title">Alias, códigos y comunicación interna</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Existen <strong>alias reconocidos</strong> para referirse a los encargados del dispositivo de vigilancia y <strong>códigos de comunicación</strong> conocidos por los habitantes, que permiten identificar su operación y distinguirla de otros actores ilegales.</p>
+            <div class="mc-tags"><span class="tag tag-org">Codificación social del poder</span><span class="tag tag-org">Normalización del actor ilegal</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Consultar a líderes comunitarios de confianza</li><li>Identificar cómo se refieren coloquialmente al servicio</li><li>Registrar patrones de comunicación observados</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">7</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 7 de 9</div>
+              <div class="mc-title">Pago por acompañamiento en actividades cotidianas</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">Los ciudadanos deben <strong>pagar por acompañamiento</strong> al realizar actividades rutinarias — ir al mercado, cobrar en banco, transportar mercancía — en el territorio controlado. El acompañamiento forzado limita la autonomía y la movilidad.</p>
+            <div class="mc-tags"><span class="tag tag-gold">Restricción de movilidad</span><span class="tag tag-gold">Economía de control</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Identificar qué actividades requieren pago</li><li>Consultar a residentes sobre restricciones cotidianas</li><li>Registrar el impacto en la economía familiar</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">8</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 8 de 9</div>
+              <div class="mc-title">Servicios financieros ilegales asociados</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">El operador de vigilancia ilegal ofrece <strong>servicios secundarios como préstamos de dinero</strong> — sistema 'gota a gota' — difundidos popularmente mediante tarjetas de presentación. Esta economía paralela profundiza la dependencia comunitaria.</p>
+            <div class="mc-tags"><span class="tag tag-red">Usura ilegal</span><span class="tag tag-red">Red financiera criminal</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Identificar si circulan tarjetas del servicio de préstamos</li><li>Consultar a residentes sobre acceso a crédito informal</li><li>Registrar tasas de interés y mecanismos de cobro</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="mc">
+          <div class="mc-head">
+            <div class="mc-num">9</div>
+            <div style="flex:1">
+              <div class="mc-label">Manifestación 9 de 9</div>
+              <div class="mc-title">Nombre popular y marca territorial</div>
+            </div>
+          </div>
+          <div class="mc-body">
+            <p class="mc-desc">El servicio ilegal tiene un <strong>nombre popular reconocido en el barrio</strong> que los ciudadanos usan con naturalidad para referirse a él, como si fuera un servicio formal. Esta legitimación social dificulta la intervención institucional.</p>
+            <div class="mc-tags"><span class="tag tag-org">Legitimación social del actor ilegal</span><span class="tag tag-org">Normalización cultural</span></div>
+            <div class="mc-ind">
+              <div class="mc-ind-lbl">🔍 Indicadores de observación en campo</div>
+              <ul><li>Consultar cómo nombra la comunidad el servicio</li><li>Identificar si el nombre se usa en conversaciones normales</li><li>Registrar si hay distinción entre el nombre formal e informal</li></ul>
+            </div>
+          </div>
+        </div>
+
+  <!-- ── MARCO NORMATIVO ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Marco <em>Normativo</em> Aplicable</div>
+  <div class="sec-sub">Normas nacionales y locales que tipifican las conductas asociadas a la vigilancia privada ilegal y que soportan jurídicamente la intervención institucional.</div>
+
+  <div class="card">
+    <div class="card-body" style="padding:22px 24px;">
+      <table class="norma-table">
+        <tr>
+          <th>Norma / Artículo</th>
+          <th>Conducta tipificada</th>
+          <th>Relación con PP7</th>
+        </tr>
+        <tr><td><span class="nt-lbl">Código Penal — Art. 244</span></td><td>Extorsión</td><td>Cobro de vacunas a comerciantes y residentes (M2, M7)</td></tr>
+        <tr><td><span class="nt-lbl">Código Penal — Art. 340</span></td><td>Concierto para delinquir agravado</td><td>Organización estructurada del operador ilegal</td></tr>
+        <tr><td><span class="nt-lbl">Código Penal — Art. 365</span></td><td>Fabricación, tráfico y porte ilegal de armas</td><td>Porte permanente de armas (M5)</td></tr>
+        <tr><td><span class="nt-lbl">Código Penal — Art. 416</span></td><td>Abuso de función pública / usurpación</td><td>Ejercicio ilegal de funciones de seguridad pública</td></tr>
+        <tr><td><span class="nt-lbl">Ley 356/1994</span></td><td>Estatuto de Vigilancia y Seguridad Privada</td><td>Ilegalidad del servicio por no contar con licencia SUPERVIGILANCIA</td></tr>
+        <tr><td><span class="nt-lbl">Código Penal — Art. 305</span></td><td>Usura</td><td>Préstamos de dinero con intereses ilegales (M8)</td></tr>
+        <tr><td><span class="nt-lbl">Decreto 356/1994 + Res. SUPERVIGILANCIA</span></td><td>Requisitos legales para prestar vigilancia privada</td><td>Base legal para intervención y judicialización</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── ENTIDADES RESPONSABLES ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Entidades <em>Responsables</em> de la Intervención</div>
+  <div class="sec-sub">Actores institucionales con competencia directa o complementaria frente al fenómeno de vigilancia privada ilegal.</div>
+
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <div class="card-hdr"><div class="c-ico ci-red">🚔</div><div><div class="c-eyebrow">Competencia primaria</div><div class="c-ttl">Entidades de seguridad y judiciales</div></div></div>
+      <div class="card-body" style="padding:16px 22px;">
+        <ul style="font-size:.86em;color:var(--ink2);line-height:2;padding-left:16px;">
+          <li><strong>Policía Nacional — SIJIN:</strong> Judicialización de portadores ilegales de armas</li>
+          <li><strong>Fiscalía General — CTI:</strong> Investigación penal por extorsión y concierto</li>
+          <li><strong>GAULA:</strong> Atención de extorsiones y secuestros</li>
+          <li><strong>SUPERVIGILANCIA:</strong> Control de empresas de vigilancia sin licencia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin:0">
+      <div class="card-hdr"><div class="c-ico ci-stl">🏛️</div><div><div class="c-eyebrow">Competencia complementaria</div><div class="c-ttl">Entidades distritales y de convivencia</div></div></div>
+      <div class="card-body" style="padding:16px 22px;">
+        <ul style="font-size:.86em;color:var(--ink2);line-height:2;padding-left:16px;">
+          <li><strong>OSCC Barranquilla:</strong> Coordinación del diagnóstico y la intervención territorial</li>
+          <li><strong>Alcaldía Local Suroriente:</strong> Articulación comunitaria e institucional</li>
+          <li><strong>Inspección de Policía:</strong> Medidas correctivas y de convivencia</li>
+          <li><strong>Consejo de Seguridad Distrital:</strong> Activación de protocolos integrados</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SEMÁFORO DE RIESGO ── -->
+  <div style="margin-top:28px;"></div>
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Escala de <em>Riesgo</em> por Manifestación</div>
+  <div class="sec-sub">Criterio orientador para la clasificación del nivel de presencia de cada manifestación en el territorio. Esta escala debe aplicarse durante el diligenciamiento del formulario de levantamiento PP7.</div>
+
+  <div class="card">
+    <div class="card-body">
+      <div class="grid2" style="margin-bottom:0;">
+        <div>
+          <div class="nivel-demo">
+            <div class="nd-btn nd-no">🟢 No presente</div>
+          </div>
+          <p style="font-size:.83em;color:var(--ink2);line-height:1.65;padding-left:4px;">No hay evidencia ni reporte de la manifestación en el sector. La situación no ha sido observada directamente ni referida por fuentes comunitarias o institucionales.</p>
+        </div>
+        <div>
+          <div class="nivel-demo">
+            <div class="nd-btn nd-leve">🟡 Leve</div>
+          </div>
+          <p style="font-size:.83em;color:var(--ink2);line-height:1.65;padding-left:4px;">Hay indicios o reportes aislados de la manifestación. Su impacto en la vida cotidiana de los ciudadanos es bajo o esporádico. Requiere monitoreo.</p>
+        </div>
+        <div>
+          <div class="nivel-demo">
+            <div class="nd-btn nd-mod">🟠 Moderada</div>
+          </div>
+          <p style="font-size:.83em;color:var(--ink2);line-height:1.65;padding-left:4px;">La manifestación es percibida por una parte significativa de la comunidad como un hecho habitual. Su presencia afecta rutinas y genera restricciones en la vida de los ciudadanos.</p>
+        </div>
+        <div>
+          <div class="nivel-demo">
+            <div class="nd-btn nd-alto">🔴 Alta</div>
+          </div>
+          <p style="font-size:.83em;color:var(--ink2);line-height:1.65;padding-left:4px;">La manifestación es abierta, generalizada y normalizada. La comunidad la vive como un hecho estructural del barrio. Requiere intervención institucional urgente y articulada.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /wrap -->
+
+<div class="footer">
+  <div><b>OSCC Barranquilla 2026</b> · Ficha Técnica Conceptual PP7 · Vigilancia Privada Ilegal · USO RESERVADO</div>
+  <div>VIRTUS GLOBAL · Consultoría Fase 2 · Barrio Rebolo · Confidencial · Versión 1.0</div>
+</div>
+
+</body>
+</html>
